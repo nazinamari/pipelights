@@ -60,14 +60,7 @@ export default function Slider({ data, component: Component }) {
           onClick={() => swiperRef.current?.slidePrev()}
           aria-label="Previous slide"
         >
-          <Icon
-            id="i-arrow-left"
-            width={24}
-            height={24}
-            fill="none"
-            stroke="currentColor"
-            aria-hidden="true"
-          />
+          <Icon id="i-arrow-left" width={24} height={24} aria-hidden="true" />
         </button>
 
         <button
@@ -77,14 +70,7 @@ export default function Slider({ data, component: Component }) {
           onClick={() => swiperRef.current?.slideNext()}
           aria-label="Next slide"
         >
-          <Icon
-            id="i-arrow-right"
-            width={24}
-            height={24}
-            fill="none"
-            stroke="currentColor"
-            aria-hidden="true"
-          />
+          <Icon id="i-arrow-right" width={24} height={24} aria-hidden="true" />
         </button>
       </div>
     </>
